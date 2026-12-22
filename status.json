@@ -1,5 +1,7 @@
 {
-  "revoked_token_ids": [],
+  "revoked_token_ids": [
+    "TEST-5"
+  ],
   "bound_machines": {
     "TEST-5": "6AFC-1F60-7C89"
   },
