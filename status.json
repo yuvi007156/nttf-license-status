@@ -1,11 +1,9 @@
 {
-  "revoked_token_ids": [
-    "TEST-5"
-  ],
-  "bound_machines": {
-    "TEST-5": "6AFC-1F60-7C89"
-  },
+  "revoked_token_ids": [],
+  
+  "bound_machines": {},
+  
   "expires_overrides": {
-    "TEST-5": "2026-12-22T20:46:00Z"
+    
   }
 }
